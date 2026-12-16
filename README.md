@@ -1,6 +1,6 @@
-#Интеграция систем (Apache Camel + PostgreSQL)
+Интеграция систем (Apache Camel + PostgreSQL)
 Проект для курса по интеграции систем. Забирает детали из CMS, сохраняет историю в PostgreSQL и отправляет CSV-отчёт в Report API.
-##Что внутри
+Что внутри
 `compose.yaml` — запуск PostgreSQL и приложения
 `Dockerfile` — сборка приложения на Java 21 и Apache Camel
 `pom.xml` — зависимости (Camel, Jackson, PostgreSQL)
@@ -11,7 +11,7 @@
 `Part.java` — модель детали
 `DemoServer.java` — локальный эмулятор для демо-режима
 `.env.example` — шаблон настроек, `.env.demo` — настройки демо
-##Запуск
+Запуск
 ```sh
 cp .env.example .env
 docker compose -p stock9-course run --build --rm app collect
